@@ -1,0 +1,14 @@
+E:\Documents\C#\OopsApp\bin\Debug\net10.0\OopsApp.exe
+E:\Documents\C#\OopsApp\bin\Debug\net10.0\OopsApp.deps.json
+E:\Documents\C#\OopsApp\bin\Debug\net10.0\OopsApp.runtimeconfig.json
+E:\Documents\C#\OopsApp\bin\Debug\net10.0\OopsApp.dll
+E:\Documents\C#\OopsApp\bin\Debug\net10.0\OopsApp.pdb
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\OopsApp.GeneratedMSBuildEditorConfig.editorconfig
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\OopsApp.AssemblyInfoInputs.cache
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\OopsApp.AssemblyInfo.cs
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\OopsApp.csproj.CoreCompileInputs.cache
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\OopsApp.dll
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\refint\OopsApp.dll
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\OopsApp.pdb
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\OopsApp.genruntimeconfig.cache
+E:\Documents\C#\OopsApp\obj\Debug\net10.0\ref\OopsApp.dll
